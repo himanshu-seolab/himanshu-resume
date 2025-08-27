@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Himanshu Kashyap • Digital Marketing Portfolio</title>
+  <style>
+    :root{
+      --bg:#0b1020; --panel:#121939; --muted:#6d79a6; --text:#e7ecff; --accent:#5b8cff; --accent2:#00d4ff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif; background:linear-gradient(180deg,#0b1020,#0b1020 40%,#0d1330); color:var(--text)}
+    a{color:var(--accent); text-decoration:none}
+    a:hover{opacity:.9}
+    .container{max-width:1100px; margin:0 auto; padding:24px}
+    header{position:sticky; top:0; backdrop-filter:saturate(180%) blur(8px); background:rgba(11,16,32,.6); border-bottom:1px solid rgba(255,255,255,.06); z-index:10}
+    nav{display:flex; align-items:center; justify-content:space-between; gap:16px}
+    .brand{display:flex; align-items:center; gap:12px}
+    .logo{width:40px; height:40px; border-radius:12px; background:linear-gradient(135deg,var(--accent),var(--accent2)); box-shadow:0 10px 20px rgba(0,0,0,.3)}
+    .brand h1{font-size:18px; margin:0}
+    .pill{display:inline-flex; gap:10px; align-items:center; padding:10px 14px; border-radius:999px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.08)}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 16px; border-radius:12px; border:1px solid rgba(255,255,255,.12); color:var(--text); background:rgba(255,255,255,.06)}
+    .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2)); border:none; color:#0b1020; font-weight:600}
+    .btn:hover{transform:translateY(-1px)}
+    .grid{display:grid; gap:20px}
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:center; padding:40px 0}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.03)); border:1px solid rgba(255,255,255,.08); border-radius:20px; padding:22px; box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .muted{color:var(--muted)}
+    h2{margin:0 0 12px 0; font-size:26px}
+    h3{margin:0 0 8px 0; font-size:18px}
+    ul{margin:12px 0 0 18px}
+    section{padding:26px 0}
+    .badges{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px}
+    .badge{padding:8px 12px; border-radius:999px; background:rgba(91,140,255,.12); border:1px solid rgba(91,140,255,.25); color:#cfe0ff; font-size:12px}
+    .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .cards .card:hover{transform:translateY(-2px)}
+    .two-col{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+    footer{padding:20px 0 40px; color:#98a3d1}
+    .links{display:flex; flex-wrap:wrap; gap:12px}
+    .linkpill{padding:10px 14px; border-radius:999px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1)}
+    @media (max-width:900px){ .hero{grid-template-columns:1fr} .cards{grid-template-columns:1fr} .two-col{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <h1>Himanshu Kashyap • Digital Marketing Specialist</h1>
+        </div>
+        <div class="links">
+          <a class="pill" href="#work">Work</a>
+          <a class="pill" href="#skills">Skills</a>
+          <a class="pill" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="pill">Remote • Performance Marketing • SEO • Funnels</p>
+        <h2 style="font-size:36px; line-height:1.15; margin-top:14px">I build campaigns that convert — ads, funnels, and SEO that drive <span style="background:linear-gradient(135deg,var(--accent),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent">real growth</span>.</h2>
+        <p class="muted">Hands-on with Google Ads, Meta Ads, YouTube, GA4, and Canva. I focus on ROI, not vanity metrics.</p>
+        <div class="grid" style="grid-template-columns:auto auto; margin-top:16px">
+          <a class="btn primary" href="sandbox:/mnt/data/Himanshu_Kashyap_Digital_Marketing_Specialist.docx">Download Resume</a>
+          <a class="btn" href="sandbox:/mnt/data/Himanshu_Kashyap_Digital_Marketing_Portfolio.pdf">View Portfolio PDF</a>
+        </div>
+        <div class="badges">
+          <span class="badge">Google Ads</span>
+          <span class="badge">Meta Ads</span>
+          <span class="badge">YouTube</span>
+          <span class="badge">SEO</span>
+          <span class="badge">Funnels</span>
+          <span class="badge">GA4</span>
+          <span class="badge">Canva</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:10px">Quick Links</h3>
+        <div class="grid" style="grid-template-columns:1fr; gap:10px">
+          <a class="btn" href="sandbox:/mnt/data/Himanshu_Kashyap_Resume_APMM.pdf">APMM Resume (Google)</a>
+          <a class="btn" href="sandbox:/mnt/data/Himanshukashyap_Cover_Letter_APMM.pdf">Cover Letter (Google)</a>
+          <a class="btn" href="sandbox:/mnt/data/Case_Study_Google_Docs_AI_GTM.pdf">Case Study 1 – Docs AI GTM</a>
+          <a class="btn" href="sandbox:/mnt/data/Case_Study_YouTube_Shorts_India.pdf">Case Study 2 – YouTube Shorts</a>
+          <a class="btn" href="sandbox:/mnt/data/Case_Study_Google_Cloud_SMEs.pdf">Case Study 3 – Google Cloud</a>
+        </div>
+        <p class="muted" style="margin-top:10px; font-size:12px">Tip: Attach 1–2 best case studies with your application, keep the rest as backup.</p>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Selected Work & Case Studies</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>SEO Growth – CyberGita</h3>
+          <p class="muted">Keyword strategy + on-page + technical hygiene for "Certified Hacker Course" in Lucknow.</p>
+          <ul>
+            <li>+120% organic impressions in 6 weeks</li>
+            <li>Local ranking improvements to Top 5</li>
+            <li>GA4 dashboards for decision-making</li>
+          </ul>
+          <p style="margin-top:10px"><a href="sandbox:/mnt/data/Himanshu_Kashyap_Digital_Marketing_Portfolio.pdf">See details in portfolio</a></p>
+        </div>
+        <div class="card">
+          <h3>Google Ads – EdTech Lead Gen (Mock)</h3>
+          <p class="muted">Search + Display with A/B ad copy and intent-driven keywords.</p>
+          <ul>
+            <li>Projected CTR 6.2%, CPL ↓ 25%</li>
+            <li>Negative keywords + funnel fixes</li>
+            <li>Landing page copywriting & QA</li>
+          </ul>
+          <p style="margin-top:10px"><a href="sandbox:/mnt/data/Himanshu_Kashyap_Digital_Marketing_Portfolio.pdf">See campaign slide</a></p>
+        </div>
+        <div class="card">
+          <h3>Social Ads – Travel Brand (Mock)</h3>
+          <p class="muted">IG Reels + YT Shorts + creator seeding. Designed with Canva.</p>
+          <ul>
+            <li>5k organic followers in 60 days</li>
+            <li>Hook-first ad copywriting</li>
+            <li>Audience testing & scaling</li>
+          </ul>
+          <p style="margin-top:10px"><a href="sandbox:/mnt/data/Himanshu_Kashyap_Digital_Marketing_Portfolio.pdf">See creatives</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="two-col">
+      <div class="card">
+        <h3>Capabilities</h3>
+        <ul>
+          <li>Performance Marketing: Google Ads, Meta Ads, YouTube</li>
+          <li>Funnels & Landing Pages: copy, UX, tracking</li>
+          <li>SEO: research, on-page, tech, local SEO</li>
+          <li>Analytics: GA4, Looker Studio, Excel</li>
+          <li>Creatives: Canva, brief writing, AI-assisted ideation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What I Optimize For</h3>
+        <ul>
+          <li>CTR, CPC, CPL, ROAS — not vanity metrics</li>
+          <li>Message-market-channel fit</li>
+          <li>Rapid testing → scale winners, kill losers</li>
+          <li>Clear reporting and ownership</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h3>Contact</h3>
+      <p>📧 himanshukashyap436@gmail.com • 📱 +91 8115465871 • Gurugram, India</p>
+      <div class="links" style="margin-top:8px">
+        <a class="linkpill" href="https://www.linkedin.com/in/himanshu-kashyap-6b5749326/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="linkpill" href="sandbox:/mnt/data/Himanshu_Kashyap_Digital_Marketing_Specialist.docx">Resume (DOCX)</a>
+        <a class="linkpill" href="sandbox:/mnt/data/Himanshu_Kashyap_Digital_Marketing_Portfolio.pdf">Portfolio (PDF)</a>
+      </div>
+    </section>
+
+    <footer>
+      <p class="muted">© 2025 Himanshu Kashyap • Built with clean HTML/CSS — ready to host on GitHub Pages/Netlify.</p>
+    </footer>
+  </main>
+</body>
+</html>
